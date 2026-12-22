@@ -1,0 +1,14 @@
+{
+  "name": "black-swan-terminal",
+  "version": "1.0.0",
+  "description": "Black Swan Terminal - Institutional Trading & Simulation Frontend Website",
+  "main": "server.cjs",
+  "scripts": {
+    "start": "node server.cjs",
+    "build": "node build_bulletproof_app.cjs",
+    "verify": "node build_bulletproof_app.cjs && node check_script_syntax.cjs && node verify_view_ids.cjs && node test_runtime_sandbox.cjs"
+  },
+  "keywords": ["trading", "terminal", "finance", "simulation", "black-swan"],
+  "author": "",
+  "license": "ISC"
+}
